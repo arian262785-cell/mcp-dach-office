@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-dach-office"
+version = "0.1.0"
+description = "Zero-dependency local Model Context Protocol (MCP) server for deterministic DACH business workflows (IBAN, USt-IdNr, § 193 BGB deadlines, sandboxed doc search)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Arian Abdi"}]
+
+[project.scripts]
+mcp-dach-office = "mcp_dach_office.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
